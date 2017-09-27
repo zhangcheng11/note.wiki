@@ -1,5 +1,6 @@
 Welcome to the note wiki!
-` @Test
+``java
+@Test
     public void matchTest(){
         String content = "张诚中国香港商务机关山大道";
         String pattern = "张诚|成长|关山";
@@ -16,4 +17,5 @@ Welcome to the note wiki!
         Pattern patter1= Pattern.compile(pattern);
         Matcher m1=patter1.matcher(content);
         logger.info("返回：{}",m1.find());
-    }`
+    }
+``
